@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("wsa-analytics-api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94d58fbc4cd57fa4f583aa6283aff0eb5d419d39")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+26c8b98aba24dc5c3de9265779989e9bdb0425fc")]
 [assembly: System.Reflection.AssemblyProductAttribute("wsa-analytics-api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("wsa-analytics-api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
